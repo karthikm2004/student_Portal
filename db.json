@@ -1,0 +1,68 @@
+{
+  "students": [
+    {
+      "id": "0ee0",
+      "name": "karthik",
+      "class": "10-A",
+      "rollNo": "23",
+      "address": "kasaragod"
+    },
+    {
+      "id": "df11",
+      "name": "Athul",
+      "class": "9-C",
+      "rollNo": "1",
+      "address": "Kozhikod"
+    },
+    {
+      "id": "a4d0",
+      "name": "Ajay",
+      "class": "10-E",
+      "rollNo": "6",
+      "address": "Wayanad"
+    },
+    {
+      "id": "58a9",
+      "name": "Divya",
+      "class": "10-B",
+      "rollNo": "30",
+      "address": "kasaragod"
+    },
+    {
+      "id": "a91b",
+      "name": "Abhinav",
+      "class": "9-B",
+      "rollNo": "9",
+      "address": "Palakkad"
+    },
+    {
+      "id": "8ba8",
+      "name": "Abhay",
+      "class": "8-A",
+      "rollNo": "5",
+      "address": "kasaragod"
+    },
+    {
+
+      "id": "5390",
+      "name": "Janya",
+      "class": "10-C",
+      "rollNo": "43",
+      "address": "Kannur"
+    },
+    {
+      "id": "67e7",
+      "name": "Sneha",
+      "class": "10-A",
+      "rollNo": "21",
+      "address": "Wayanad"
+    },
+    {
+      "id": "e13d",
+      "name": "Jithin",
+      "class": "10-A",
+      "rollNo": "12",
+      "address": "Malappuram"
+    }
+  ]
+}
